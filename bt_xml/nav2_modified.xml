@@ -32,9 +32,11 @@
         </ReactiveFallback>
 
       </RecoveryNode>
-      <!-- ESTA PARTE É QUE GARANTE EXECUÇÃO APÓS SUCESSO -->
-      <Spin spin_dist="3.14159"/>
-
+      <!-- ConeInSight/   NAO FUNCIONA -->
+      <Spin spin_dist="0.785398163"/>
+      <Spin spin_dist="-1.570796339"/>
+      <Spin spin_dist="1.57079633"/>
+      <Spin spin_dist="-0.785398163"/>
     </Sequence>
 
   </BehaviorTree>
